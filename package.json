@@ -1,0 +1,12 @@
+{
+  "name": "linkup-api-migration-specstream",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test node/test.mjs"
+  },
+  "dependencies": {
+    "linkup-sdk": "^3.8.0"
+  }
+}
